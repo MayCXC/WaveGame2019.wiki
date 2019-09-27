@@ -1,4 +1,4 @@
-<!----- Conversion time: 2.602 seconds.
+<!----- Conversion time: 3.362 seconds.
 
 
 Using this Markdown file:
@@ -11,7 +11,7 @@ Using this Markdown file:
 Conversion notes:
 
 * Docs to Markdown version 1.0β17
-* Wed Sep 25 2019 09:28:23 GMT-0700 (PDT)
+* Fri Sep 27 2019 08:23:56 GMT-0700 (PDT)
 * Source doc: https://docs.google.com/open?id=15WThIXakuVU6xxJwH_ZL1fDoRjgJ50jC49aPwzOiWzI
 ----->
 
@@ -44,6 +44,12 @@ Alternate Game Modes test cases must pass
    </td>
   </tr>
   <tr>
+   <td><strong>Tester</strong>
+   </td>
+   <td colspan="2" >AP
+   </td>
+  </tr>
+  <tr>
    <td><strong>Test objective</strong>
    </td>
    <td colspan="2" >Demonstrate that multiple graphical themes can be selected and added to WaveGame
@@ -70,7 +76,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>1. Cycle through each theme in the main menu
    </td>
-   <td>Many different background textures display without the menu freezing
+   <td>Many different background textures display without the menu freezing.
    </td>
    <td>
    </td>
@@ -78,7 +84,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>2. Play each gamemode with a different theme
    </td>
-   <td>Game mechanics are unaffected by themes while textures appear different
+   <td>Game mechanics are unaffected by themes while textures appear different.
    </td>
    <td>
    </td>
@@ -94,7 +100,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td><strong>Test Cleanup</strong>
    </td>
-   <td>Remove test themes from version control
+   <td>Remove test themes from version control.
    </td>
    <td>
    </td>
@@ -139,6 +145,12 @@ Alternate Game Modes test cases must pass
    </td>
   </tr>
   <tr>
+   <td><strong>Tester</strong>
+   </td>
+   <td colspan="2" >AP
+   </td>
+  </tr>
+  <tr>
    <td><strong>Test objective</strong>
    </td>
    <td colspan="2" >Demonstrate that multiple different game modes can be selected and played
@@ -165,7 +177,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>1. Play each game mode available in the main menu
    </td>
-   <td>Game mechanics change while game assets maintain a consistent appearance
+   <td>Game mechanics change while game assets maintain a consistent appearance.
    </td>
    <td>
    </td>
@@ -181,7 +193,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td><strong>Test Cleanup</strong>
    </td>
-   <td>Delete highscores.csv
+   <td>Delete highscores.csv.
    </td>
    <td>
    </td>
@@ -223,6 +235,12 @@ Alternate Game Modes test cases must pass
    <td><strong>Test interdependencies</strong>
    </td>
    <td colspan="2" >See How to Setup & Play.txt
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Tester</strong>
+   </td>
+   <td colspan="2" >AP
    </td>
   </tr>
   <tr>
@@ -343,7 +361,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>1. Pick up a power-up within a stage
    </td>
-   <td>Power-up effect activates, and the player understands what is happening
+   <td>Power-up effect activates, and the player understands what is happening.
    </td>
    <td>
    </td>
@@ -351,7 +369,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>2. Obtain a post-boss power-up
    </td>
-   <td>Player will understand how to use the power-up upon receiving it
+   <td>Player will understand how to use the power-up upon receiving it.
    </td>
    <td>
    </td>
@@ -376,7 +394,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td><strong>Test name</strong>
    </td>
-   <td colspan="2" >Avatar Automatic Movement
+   <td colspan="2" >Player Automatic Movement
    </td>
   </tr>
   <tr>
@@ -406,7 +424,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td><strong>Test objective</strong>
    </td>
-   <td colspan="2" >Demonstrate that the avatar automatically moving bug is no longer a problem
+   <td colspan="2" >Demonstrate that the player automatically moving bug is no longer a problem
    </td>
   </tr>
   <tr>
@@ -430,7 +448,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>1. Press the “Waves” button
    </td>
-   <td>Player has full control of their movement at the start of the game
+   <td>Player has full control of their movement at the start of the game.
    </td>
    <td>
    </td>
@@ -445,6 +463,189 @@ Alternate Game Modes test cases must pass
   </tr>
   <tr>
    <td colspan="3" ><strong>Test Result</strong>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td><strong>Test name</strong>
+   </td>
+   <td colspan="2" >Better Settings 
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test creator</strong>
+   </td>
+   <td colspan="2" >Amanda Gil 
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test date</strong>
+   </td>
+   <td colspan="2" >9/20/19
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test interdependencies</strong>
+   </td>
+   <td colspan="2" >See How to Setup & Play.txt
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Tester</strong>
+   </td>
+   <td colspan="2" >AG
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test objective</strong>
+   </td>
+   <td colspan="2" >Demonstrate that the user can maneuver the menu screen without difficulty
+   </td>
+  </tr>
+  <tr>
+   <td colspan="3" ><strong>Test Procedure</strong>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test Setup</strong>
+   </td>
+   <td colspan="2" >N/A
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Step. Action</strong>
+   </td>
+   <td><strong>Expected result</strong>
+   </td>
+   <td><strong>Pass (👌/🚫)</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>1. Press each button in the main menu
+   </td>
+   <td>The buttons complete the appropriate function.
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>2. Sound can be muted or turned on 
+   </td>
+   <td>Music should stop or start depending on the option chosen by the user.
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>3. Help button explains the game and the power-up system 
+   </td>
+   <td>Users should be able to recognize and pick up the game faster by using the help menu to know what is in the game.
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test Cleanup</strong>
+   </td>
+   <td>N/A
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="3" ><strong>Test Result</strong>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="3" >
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td><strong>Test name</strong>
+   </td>
+   <td colspan="2" >Side Scroller
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test creator</strong>
+   </td>
+   <td colspan="2" >Amanda Gil 
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test date</strong>
+   </td>
+   <td colspan="2" >9/20/19
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test interdependencies</strong>
+   </td>
+   <td colspan="2" >See How to Setup & Play.txt \
+Alternate Game Modes test cases must pass
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Tester</strong>
+   </td>
+   <td colspan="2" >AG
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test objective</strong>
+   </td>
+   <td colspan="2" >Demonstrate that multiple game modes can be selected and added to WaveGame
+   </td>
+  </tr>
+  <tr>
+   <td colspan="3" ><strong>Test Procedure</strong>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test Setup</strong>
+   </td>
+   <td colspan="2" >N/A
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Step. Action</strong>
+   </td>
+   <td><strong>Expected result</strong>
+   </td>
+   <td><strong>Pass (👌/🚫)</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>1. Play gamemode with a different theme
+   </td>
+   <td>User can play side scroller instead of WaveGame.
+   </td>
+   <td><strong>🚫</strong>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Test Cleanup</strong>
+   </td>
+   <td>N/A
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="3" ><strong>Test Result</strong>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="3" >
    </td>
   </tr>
 </table>
@@ -478,6 +679,12 @@ Alternate Game Modes test cases must pass
    </td>
   </tr>
   <tr>
+   <td><strong>Tester</strong>
+   </td>
+   <td colspan="2" >MM
+   </td>
+  </tr>
+  <tr>
    <td><strong>Test objective</strong>
    </td>
    <td colspan="2" >Allow each game mode to also support a second player to play (Locally)
@@ -504,7 +711,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>1. Select 2 player option from menu
    </td>
-   <td>Clicking the text that says player 1 or player 2 should highlight when selected
+   <td>Clicking the text that says player 1 or player 2 should highlight when selected.
    </td>
    <td>
    </td>
@@ -512,7 +719,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>2. Play each gamemode with 2 player option selected
    </td>
-   <td>Each game mode should have two avatars instead of one and should be separately controlled by arrow keys and wasd keys
+   <td>Each game mode should have two avatars instead of one and should be separately controlled by arrow keys and WASD keys.
    </td>
    <td>
    </td>
@@ -520,7 +727,7 @@ Alternate Game Modes test cases must pass
   <tr>
    <td>3. Play each gamemode with 1 player option selected
    </td>
-   <td>Each game mode should only have one avatar and can be controlled by arrows keys OR wasd
+   <td>Each game mode should only have one avatar and can be controlled by arrows keys or WASD.
    </td>
    <td>
    </td>
@@ -571,6 +778,12 @@ Alternate Game Modes test cases must pass
    </td>
   </tr>
   <tr>
+   <td><strong>Tester</strong>
+   </td>
+   <td colspan="2" >MM
+   </td>
+  </tr>
+  <tr>
    <td><strong>Test objective</strong>
    </td>
    <td colspan="2" >Make sure each level correctly renders enemies so they are visible and avoidable
@@ -598,22 +811,6 @@ Alternate Game Modes test cases must pass
    <td>1. Start a game and then hit escape and then start a new game
    </td>
    <td>Each level should render enemies as soon as the wave starts.
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
    </td>
    <td>
    </td>
