@@ -629,7 +629,7 @@ Alternate Game Modes test cases must pass
    </td>
    <td>User can play side scroller instead of WaveGame.
    </td>
-   <td><strong>🚫</strong>
+   <td><strong></strong>
    </td>
   </tr>
   <tr>
